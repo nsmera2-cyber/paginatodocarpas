@@ -13,41 +13,15 @@
         <div class="header__container">
             <!-- Izquierda: Logo -->
             <div class="header__logo-group">
-                <a href="https://example.com" class="header__logo-link">
-                    <img src="https://example.com/img/placeholder-logo.png" alt="Lorem" class="header__logo">
+                <a href="images/logo.png" class="header__logo-link">
+                    <img src="images/logo.png" alt="Lorem" class="header__logo">
                 </a>
-            </div>
-
-            <!-- Derecha: Controles -->
-            <div class="header__controls">
-                <!-- Selector de Moneda/Idioma -->
-                <button class="header__dropdown-btn" aria-haspopup="listbox" aria-label="Lorem">
-                    <span class="header__dropdown-text">Lorem</span>
-                    <svg class="header__dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
-                        <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                    </svg>
-                </button>
-
-                <!-- Dropdown Panel (oculto por defecto) -->
-                <div class="header__dropdown-panel" hidden role="listbox">
-                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
-                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
-                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
+                <div class="texto-header">
+                    <h1>TODO CARPAS</h1>
                 </div>
-
-                <!-- Botón Carrito -->
-                <button class="header__cart-btn" aria-label="Lorem">
-                    <svg class="header__cart-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M3 3H5L7.68 15.39C7.77 15.8 8.02 16.15 8.37 16.37C8.72 16.59 9.13 16.61 9.5 16.42L20 11.2V11.2C20.31 11.04 20.55 10.77 20.65 10.45C20.75 10.13 20.7 9.78 20.51 9.5L9.91 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                    <span class="header__cart-badge" id="cartBadge" data-count="Lorem">Lorem</span>
-                </button>
-
-                <!-- Botón Principal CTA -->
-                <button class="header__cta-btn" data-action="open-modal" aria-label="Lorem">
-                    Lorem
-                </button>
             </div>
+
+            
         </div>
     </header>
 
@@ -90,31 +64,27 @@
             <!-- Columna Izquierda: Card Destacada -->
             <aside class="main__sidebar">
                 <section class="featured-card">
-                    <h2 class="featured-card__title">Lorem</h2>
+                    <h2 class="featured-card__title">¡Lo más comprado!</h2>
                     
                     <div class="featured-product">
                         <!-- Imagen del Producto -->
-                        <img src="https://example.com/img/placeholder-product.png" alt="Lorem" class="featured-product__image">
+                        <img src="images/coco.png" alt="Lorem" class="featured-product__image">
 
                         <!-- Información del Producto -->
                         <div class="featured-product__info">
-                            <h3 class="featured-product__name">Lorem</h3>
-                            <p class="featured-product__tag">Lorem ipsum</p>
+                            <h3 class="featured-product__name">Cóctel de coco</h3>
+                            <p class="featured-product__tag">Cóctel de coco suave y cremoso, servido con hielo y una presentación limpia y tropical, ideal para quienes buscan un sabor clásico y refrescante.</p>
                         </div>
 
                         <!-- Precio -->
-                        <p class="featured-product__price" data-price="Lorem">Lorem ipsum</p>
+                        <p class="featured-product__price" data-price="Lorem">2.00 USD</p>
 
                         <!-- Acciones -->
                         <div class="featured-product__actions">
                             <button class="featured-product__btn-buy" data-action="add-to-cart" aria-label="Lorem">
-                                <svg class="featured-product__icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                                    <path d="M2 2H3.5L5.02 11.04C5.08 11.4 5.27 11.75 5.56 11.99C5.85 12.23 6.22 12.35 6.59 12.3L14.67 11.4V11.4C14.92 11.37 15.15 11.24 15.3 11.04C15.45 10.84 15.5 10.58 15.43 10.34L7.43 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                                Lorem
-                            </button>
-                            <button class="featured-product__btn-info" aria-label="Lorem">
-                                <span class="featured-product__icon-text">i</span>
+                                <path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            
+                                Pídelo en la ESPE
                             </button>
                         </div>
                     </div>
@@ -126,10 +96,10 @@
                 <article class="products-section">
                     <!-- Encabezado -->
                     <header class="products-section__header">
-                        <h1 class="products-section__title">Lorem</h1>
+                        <h1 class="products-section__title">Productos TODOCARPAS</h1>
                         <p class="products-section__description">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-                            <strong>Lorem ipsum dolor</strong> sit amet, consectetur adipiscing.
+                            A tu  
+                            <strong>salud,</strong> vamos a brindar!
                         </p>
                     </header>
 
@@ -137,132 +107,44 @@
                     <div class="products-grid" id="productsGrid">
                         <!-- Producto 1 -->
                         <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-1.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="1">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                            <img src="images/chicle.jpeg" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Cóctel de Chicle</h3>
+                            <p class="product-card__subtitle">Cóctel de chicle refrescante, con un sabor dulce y nostálgico, ideal para compartir en fiestas y momentos divertidos. al disfrute</p>
+                            <p class="product-card__price">2.00 USD</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Pídelo en la ESPE</button>
                         </div>
 
                         <!-- Producto 2 -->
                         <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-2.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="2">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                            <img src="images/maracuya.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Cóctel de Maracuyá</h3>
+                            <p class="product-card__subtitle">Cóctel de maracuyá refrescante, con pulpa natural y un toque cítrico equilibrado ideal para días calurosos.</p>
+                            <p class="product-card__price">2.00 USD</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Pídelo en la ESPE</button>
                         </div>
 
                         <!-- Producto 3 -->
                         <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-3.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="3">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                            <img src="images/uva.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Cóctel de uva</h3>
+                            <p class="product-card__subtitle">Cóctel de uva suave y aromático, con un sabor frutal definido y una textura ligera, perfecto para disfrutar en cualquier ocasión.</p>
+                            <p class="product-card__price">2.00 USD</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Pídelo en la ESPE</button>
                         </div>
 
                         <!-- Producto 4 -->
                         <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-4.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="4">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
-                        </div>
-
-                        <!-- Producto 5 -->
-                        <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-5.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="5">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
-                        </div>
-
-                        <!-- Producto 6 -->
-                        <div class="product-card">
-                            <img src="https://example.com/img/placeholder-item-6.png" alt="Lorem" class="product-card__image">
-                            <h3 class="product-card__title">Lorem</h3>
-                            <p class="product-card__subtitle">Lorem ipsum</p>
-                            <p class="product-card__price" data-price="6">Lorem ipsum</p>
-                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
-                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                            <img src="images/coco.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Cóctel de coco</h3>
+                            <p class="product-card__subtitle">Cóctel de coco refrescante y cremoso, con un sabor tropical intenso y una textura suave, ideal para climas cálidos.</p>
+                            <p class="product-card__price">2.00 USD</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Pídelo en la ESPE</button>
                         </div>
                     </div>
                 </article>
             </section>
         </div>
     </main>
-
-    <!-- ==================== MODAL (LOGIN/CUENTA) ==================== -->
-    <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-        <!-- Overlay -->
-        <div class="modal__overlay" data-action="close-modal"></div>
-
-        <!-- Contenido del Modal -->
-        <div class="modal__content">
-            <!-- Header del Modal -->
-            <div class="modal__header">
-                <h2 class="modal__title" id="modalTitle">Lorem</h2>
-                <button class="modal__close" data-action="close-modal" aria-label="Lorem">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                        <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                    </svg>
-                </button>
-            </div>
-
-            <!-- Formulario -->
-            <form class="modal__form" id="authForm">
-                <!-- Email -->
-                <div class="form-group">
-                    <label for="emailInput" class="form-group__label">Lorem</label>
-                    <input 
-                        type="email" 
-                        id="emailInput" 
-                        class="form-group__input" 
-                        placeholder="Lorem ipsum" 
-                        required
-                    >
-                </div>
-
-                <!-- Contraseña -->
-                <div class="form-group">
-                    <label for="passwordInput" class="form-group__label">Lorem</label>
-                    <input 
-                        type="password" 
-                        id="passwordInput" 
-                        class="form-group__input" 
-                        placeholder="Lorem ipsum" 
-                        required
-                    >
-                </div>
-
-                <!-- Checkbox Recordar -->
-                <div class="form-group form-group--checkbox">
-                    <input 
-                        type="checkbox" 
-                        id="rememberCheckbox" 
-                        class="form-group__checkbox"
-                    >
-                    <label for="rememberCheckbox" class="form-group__checkbox-label">Lorem</label>
-                </div>
-
-                <!-- Botón Principal -->
-                <button type="submit" class="modal__btn-primary">Lorem</button>
-            </form>
-
-            <!-- Link Secundario -->
-            <p class="modal__footer">
-                <a href="https://example.com" class="modal__link">Lorem</a>
-            </p>
-        </div>
-    </div>
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="footer" role="contentinfo">
