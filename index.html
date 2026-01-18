@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorem - Tienda</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==================== HEADER PRINCIPAL ==================== -->
+    <header class="header" role="banner">
+        <div class="header__container">
+            <!-- Izquierda: Logo -->
+            <div class="header__logo-group">
+                <a href="https://example.com" class="header__logo-link">
+                    <img src="https://example.com/img/placeholder-logo.png" alt="Lorem" class="header__logo">
+                </a>
+            </div>
+
+            <!-- Derecha: Controles -->
+            <div class="header__controls">
+                <!-- Selector de Moneda/Idioma -->
+                <button class="header__dropdown-btn" aria-haspopup="listbox" aria-label="Lorem">
+                    <span class="header__dropdown-text">Lorem</span>
+                    <svg class="header__dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                        <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+
+                <!-- Dropdown Panel (oculto por defecto) -->
+                <div class="header__dropdown-panel" hidden role="listbox">
+                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
+                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
+                    <a href="https://example.com" class="header__dropdown-item" role="option">Lorem</a>
+                </div>
+
+                <!-- Botón Carrito -->
+                <button class="header__cart-btn" aria-label="Lorem">
+                    <svg class="header__cart-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M3 3H5L7.68 15.39C7.77 15.8 8.02 16.15 8.37 16.37C8.72 16.59 9.13 16.61 9.5 16.42L20 11.2V11.2C20.31 11.04 20.55 10.77 20.65 10.45C20.75 10.13 20.7 9.78 20.51 9.5L9.91 1" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="header__cart-badge" id="cartBadge" data-count="Lorem">Lorem</span>
+                </button>
+
+                <!-- Botón Principal CTA -->
+                <button class="header__cta-btn" data-action="open-modal" aria-label="Lorem">
+                    Lorem
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== NAVEGACIÓN ==================== -->
+    <nav class="navbar" role="navigation" aria-label="Lorem">
+        <div class="navbar__container">
+            <ul class="navbar__list">
+                <li class="navbar__item">
+                    <a href="https://example.com" class="navbar__link navbar__link--active">Lorem</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="https://example.com" class="navbar__link">
+                        Lorem
+                        <svg class="navbar__dropdown-indicator" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                            <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                </li>
+                <li class="navbar__item">
+                    <a href="https://example.com" class="navbar__link">Lorem</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="https://example.com" class="navbar__link">
+                        Lorem
+                        <svg class="navbar__dropdown-indicator" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                            <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                </li>
+                <li class="navbar__item">
+                    <a href="https://example.com" class="navbar__link">Lorem</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main class="main" role="main">
+        <div class="main__container">
+            <!-- Columna Izquierda: Card Destacada -->
+            <aside class="main__sidebar">
+                <section class="featured-card">
+                    <h2 class="featured-card__title">Lorem</h2>
+                    
+                    <div class="featured-product">
+                        <!-- Imagen del Producto -->
+                        <img src="https://example.com/img/placeholder-product.png" alt="Lorem" class="featured-product__image">
+
+                        <!-- Información del Producto -->
+                        <div class="featured-product__info">
+                            <h3 class="featured-product__name">Lorem</h3>
+                            <p class="featured-product__tag">Lorem ipsum</p>
+                        </div>
+
+                        <!-- Precio -->
+                        <p class="featured-product__price" data-price="Lorem">Lorem ipsum</p>
+
+                        <!-- Acciones -->
+                        <div class="featured-product__actions">
+                            <button class="featured-product__btn-buy" data-action="add-to-cart" aria-label="Lorem">
+                                <svg class="featured-product__icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M2 2H3.5L5.02 11.04C5.08 11.4 5.27 11.75 5.56 11.99C5.85 12.23 6.22 12.35 6.59 12.3L14.67 11.4V11.4C14.92 11.37 15.15 11.24 15.3 11.04C15.45 10.84 15.5 10.58 15.43 10.34L7.43 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Lorem
+                            </button>
+                            <button class="featured-product__btn-info" aria-label="Lorem">
+                                <span class="featured-product__icon-text">i</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+
+            <!-- Columna Derecha: Card Principal + Grid -->
+            <section class="main__content">
+                <article class="products-section">
+                    <!-- Encabezado -->
+                    <header class="products-section__header">
+                        <h1 class="products-section__title">Lorem</h1>
+                        <p class="products-section__description">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                            <strong>Lorem ipsum dolor</strong> sit amet, consectetur adipiscing.
+                        </p>
+                    </header>
+
+                    <!-- Grid de Productos -->
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Producto 1 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-1.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="1">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+
+                        <!-- Producto 2 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-2.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="2">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+
+                        <!-- Producto 3 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-3.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="3">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+
+                        <!-- Producto 4 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-4.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="4">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+
+                        <!-- Producto 5 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-5.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="5">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+
+                        <!-- Producto 6 -->
+                        <div class="product-card">
+                            <img src="https://example.com/img/placeholder-item-6.png" alt="Lorem" class="product-card__image">
+                            <h3 class="product-card__title">Lorem</h3>
+                            <p class="product-card__subtitle">Lorem ipsum</p>
+                            <p class="product-card__price" data-price="6">Lorem ipsum</p>
+                            <button class="product-card__btn" data-action="add-to-cart" aria-label="Lorem">Lorem</button>
+                            <a href="https://example.com" class="product-card__link">Lorem</a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <!-- ==================== MODAL (LOGIN/CUENTA) ==================== -->
+    <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <!-- Overlay -->
+        <div class="modal__overlay" data-action="close-modal"></div>
+
+        <!-- Contenido del Modal -->
+        <div class="modal__content">
+            <!-- Header del Modal -->
+            <div class="modal__header">
+                <h2 class="modal__title" id="modalTitle">Lorem</h2>
+                <button class="modal__close" data-action="close-modal" aria-label="Lorem">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M15 5L5 15M5 5L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Formulario -->
+            <form class="modal__form" id="authForm">
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="emailInput" class="form-group__label">Lorem</label>
+                    <input 
+                        type="email" 
+                        id="emailInput" 
+                        class="form-group__input" 
+                        placeholder="Lorem ipsum" 
+                        required
+                    >
+                </div>
+
+                <!-- Contraseña -->
+                <div class="form-group">
+                    <label for="passwordInput" class="form-group__label">Lorem</label>
+                    <input 
+                        type="password" 
+                        id="passwordInput" 
+                        class="form-group__input" 
+                        placeholder="Lorem ipsum" 
+                        required
+                    >
+                </div>
+
+                <!-- Checkbox Recordar -->
+                <div class="form-group form-group--checkbox">
+                    <input 
+                        type="checkbox" 
+                        id="rememberCheckbox" 
+                        class="form-group__checkbox"
+                    >
+                    <label for="rememberCheckbox" class="form-group__checkbox-label">Lorem</label>
+                </div>
+
+                <!-- Botón Principal -->
+                <button type="submit" class="modal__btn-primary">Lorem</button>
+            </form>
+
+            <!-- Link Secundario -->
+            <p class="modal__footer">
+                <a href="https://example.com" class="modal__link">Lorem</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer__container">
+            <p class="footer__text">Lorem ipsum dolor sit amet &copy; 2026</p>
+            <a href="https://example.com" class="footer__link">Lorem</a>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="app.js" defer></script>
+
+</body>
+</html>
